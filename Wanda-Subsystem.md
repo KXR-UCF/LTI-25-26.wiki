@@ -9,20 +9,22 @@ Wanda is the embedded electronics and software system located on the test stand.
 # Hardware Components 
 ### Raspberry Pi 5:
 Main computer running Linux
-- Connected to [KXR AD1256 Pi Hat](#ads1256-24-bit-adc) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
+- Connected to [KXR AD1256 Pi Hat](#KXR-ADS1256-Pi-Hat) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
 - Hosts QuestDB database for data acquisition using docker
 
-### ADS1256 24-bit ADC: 
+### KXR ADS1256 Pi Hat
+Design Documentation available [here](https://github.com/KXR-UCF/LTI-25/tree/main/ADS1256/Pi%20Hat)
+- Interfaces up to four sensors with the Raspberry Pi
+- Uses a HiLetgo [ADS1256](#ads1256-24-bit-adc) breakout board
+    - The [ADS1256](#ads1256-24-bit-adc) is used to convert the analog inputs from the sensors into digital inputs the Pi can read
+- Up to 2 hats can be stacked per raspberry pi
+
+#### ADS1256 24-bit ADC: 
 High-precision analog-to-digital converter 
 - 8-single channel inputs (configured for 4 differential channels)
 - SPI communication interface 
 - Configurable gain (1x to 64x) 
 - Configurable sampling rates (5 to 30,000 SPS) 
-- Sensors are powered from regulated rails (e.g., 24 V for 4–20 mA loops; 5/12 V as required). 
-- The ADS1256 only measures inputs. Max safe input (after front-end) must remain within ADC common-mode and absolute maximum ratings. 
-- Attached to KXR ADS1256 Pi Hat
-    - Routes ADS1256 to sensors and the Pi pins
-    - Stackable up to 2 hats per Pi
 - In differential mode, returns values from 0x000000 to 0x7fffff
     - To get voltage multiply by 5.0/0x7fffff
 
@@ -51,10 +53,10 @@ High-precision analog-to-digital converter
 - Manages multiple KXR ADS1256 Pi Hats
 - Configuration-driven sensor mapping via config.yaml 
 - Converts raw ADC values to engineering units 
-- Load cell tare calibration (averages 100 readings) and scaling 
+- Load cell tare calibration (averages multiple readings) 
 
 ### Socket Server ([socket_server.py](https://github.com/KXR-UCF/LTI-25/blob/main/sockets/socket_server.py)) 
-- TCP server listens on the configured Wanda socket address — see Config Appendix 
+- TCP server listens on port 9600
 - Receives control commands from Cosmo 
 - Translates commands to GPIO relay actuation 
 - GPIO cleanup on shutdown (all relays set to OFF state) 
