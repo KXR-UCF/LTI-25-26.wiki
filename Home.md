@@ -10,7 +10,7 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 - **Static Fire Tests** \- Full propulsion system testing with ignition (valves, plumbing, combustion) while rocket remains stationary.  
 - **Launch Operations** \- Future capability for actual rocket launches
 
-## System Architecture
+# System Architecture
 
 The Cosmo-Wanda control system consists of two primary electronic subsystems connected via wireless communication:
 
