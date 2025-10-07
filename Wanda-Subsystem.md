@@ -7,21 +7,22 @@ Wanda is the embedded electronics and software system located on the test stand.
 **Actuator Control**: Activates GPIO pins to control relay board  
 
 # Hardware Components 
-### Raspberry Pi 5 Model B: 
+### Raspberry Pi 5:
 Main computer running Linux
 - Connected to [KXR AD1256 Pi Hat](#ads1256-24-bit-adc) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
 - Hosts QuestDB database for data acquisition using docker
 
-
 ### ADS1256 24-bit ADC: 
 High-precision analog-to-digital converter 
-- 8-single channel inputs (configured for 4 differential channels) 
+- 8-single channel inputs (configured for 4 differential channels)
 - SPI communication interface 
 - Configurable gain (1x to 64x) 
 - Configurable sampling rates (5 to 30,000 SPS) 
 - Sensors are powered from regulated rails (e.g., 24 V for 4–20 mA loops; 5/12 V as required). 
 - The ADS1256 only measures inputs. Max safe input (after front-end) must remain within ADC common-mode and absolute maximum ratings. 
-- Stackable up to 2 hats per Pi
+- Attached to KXR ADS1256 Pi Hat
+    - Routes ADS1256 to sensors and the Pi pins
+    - Stackable up to 2 hats per Pi
 - In differential mode, returns values from 0x000000 to 0x7fffff
     - To get voltage multiply by 5.0/0x7fffff
 
