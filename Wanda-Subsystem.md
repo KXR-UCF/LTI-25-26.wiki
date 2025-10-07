@@ -1,5 +1,5 @@
 # About
-Wanda is the embedded electronics and software module located on the test stand. While the test stand provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
+Wanda is the embedded electronics and software system located on the test stand. While the test stand provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
 
 **Data Processing**: Converts raw ADC values to engineering units  
 **Data Transmission**: Stores data in QuestDB and sends sensor data back to Cosmo   
