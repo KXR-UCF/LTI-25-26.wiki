@@ -10,7 +10,7 @@ Cosmo is the operator control station housing the interface for the entire syste
 - Display real-time sensor data and system status  
 - Provide emergency controls and system monitoring
 
-## Hardware Components {#hardware-components-1}
+## Hardware Components
 
 **Laptop/Computer**: Runs control software and user interface
 
