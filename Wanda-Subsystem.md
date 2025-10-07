@@ -1,4 +1,4 @@
-# About
+## About
 Wanda is the embedded electronics and software system located on the test stand. While the test stand provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
 
 **Data Processing**: Converts raw ADC values to engineering units  
@@ -6,7 +6,7 @@ Wanda is the embedded electronics and software system located on the test stand.
 **Command Reception**: Listens for valve commands from Cosmo  
 **Actuator Control**: Activates GPIO pins to control relay board  
 
-# Hardware Components 
+## Hardware Components 
 ### Raspberry Pi 5:
 Main computer running Linux
 - Connected to [KXR AD1256 Pi Hat](#KXR-ADS1256-Pi-Hat) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
@@ -45,7 +45,7 @@ Datasheet available [here](https://m.media-amazon.com/images/I/91LyoshYOlL.pdf?r
 - Relays are remotely controlled switches 
     - This allows for the pi to switch on and off higher voltage lines
 
-# Software Components
+## Software Components
 ### ADS1256 Module ([ADS1256.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/ADS1256.py)) 
 - Low-level SPI communication with ADC chips Channel reading and configuration management 
 - Hardware initialization and calibration 

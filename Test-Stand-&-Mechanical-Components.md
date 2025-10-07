@@ -8,7 +8,7 @@ Electrical/Software side of Test Stand (Wanda).
 
 **Relationship to Wanda:** The test stand is the physical system that Wanda (the electronic control system) actuates and monitors. Wanda's relays control the test stand's valves, and Wanda's ADCs read the test stand's sensors. Think of it as: Test Stand \= the mechanical body, Wanda \= the electronic brain.
 
-# Test Stand Structure
+## Test Stand Structure
 
 **Engine Mount Assembly**
 
@@ -21,7 +21,7 @@ Electrical/Software side of Test Stand (Wanda).
 
 The test stand has two primary fluid systems:
 
-## Nitrous Oxide (NOx) System
+### Nitrous Oxide (NOx) System
 
 - **NOx Storage Tank** \- High-pressure vessel for oxidizer storage  
 - **NOx Fill Valve** \- Controlled via Relay 1 (GPIO Pin 5\)  
@@ -37,7 +37,7 @@ The test stand has two primary fluid systems:
 - **Feed Lines** \- Stainless steel hard lines and reinforced flex hoses  
 - **Quick Disconnects** \- Enable rapid system reconfiguration
 
-## Nitrogen Pressurant System
+### Nitrogen Pressurant System
 
 - **Nitrogen Storage** \- High-pressure bottles (typically 3000+ PSI)  
 - **Pressure Regulators** \- Step down pressure for tank pressurization  
@@ -50,7 +50,7 @@ The test stand has two primary fluid systems:
 - **Check Valves** \- Prevent backflow into nitrogen supply  
 - **Pressure Relief Devices** \- Hardware safety backups
 
-# Ignition System
+## Ignition System
 
 **Igniter Hardware**
 
@@ -70,11 +70,11 @@ The test stand has two primary fluid systems:
   - Delivers ignition voltage/current to igniter  
   - Final step in firing sequence
 
-# Instrumentation & Sensors
+## Instrumentation & Sensors
 
 The test stand is instrumented with multiple sensor types for real-time monitoring:
 
-## Load Cells
+### Load Cells
 
 - **Type**: Strain gauge-based load cells  
 - **Output**: Differential analog voltage (typically 0-20mV at full scale)  
@@ -86,7 +86,7 @@ The test stand is instrumented with multiple sensor types for real-time monitori
   - Typically 3 load cells to measure the thrust  
 - **Connection**: ADS1256 ADC via custom PCB signal conditioning
 
-## Pressure Transducers
+### Pressure Transducers
 
 ![][image4]
 
@@ -153,7 +153,7 @@ The test stand is instrumented with multiple sensor types for real-time monitori
 - **Purpose**: Monitor system pressures throughout test sequence  
 - **Connection**: ADS1256 ADC via custom PCB signal conditioning
 
-## Thermocouples
+### Thermocouples
 
 \`  
 ![][image5]
@@ -199,9 +199,9 @@ The test stand is instrumented with multiple sensor types for real-time monitori
 - Note: Red wire is always negative across all types  
 - Positive wire color identifies the thermocouple type
 
-# Plumbing & Flow Control
+## Plumbing & Flow Control
 
-## Example
+### Example
 
 ![][image6]
 
@@ -244,7 +244,7 @@ The test stand uses similar P\&ID documentation to map out propellant flow paths
 - Pressure relief valves: Hardware backup to software control  
 - Physical barriers: Blast shields and containment
 
-# Power Distribution
+## Power Distribution
 
 **Test Stand Power**
 
