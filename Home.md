@@ -1,16 +1,23 @@
 > [!NOTE]
 > This wiki may be missing information while we transfer our documentation here.
 
-Launch Test & Infrastructure, as a collective whole, supports the development of liquid, solid, and hybrid propulsion projects.  
+<p align="center">
+    <img width="320" height="320" alt="LTI_logo" src="https://github.com/user-attachments/assets/b84b0681-fbff-4b82-a91c-25062f114b9c" />  
+</p>
+<h1 align="center"> Launch & Test Infrastructure (LTI) </h1>
+
+
+
+Launch & Test Infrastructure, as a collective whole, supports the development of liquid, solid, and hybrid propulsion projects.  
 Remote operation is essential due to the explosive nature of rocket testing and regulatory requirements at airport testing locations.
 
-# Supported Operations
+## Supported Operations
 
 - **Cold Flow Tests** \- Pressurized inert fluid (usually nitrogen or water) flowed through the system without ignition to validate plumbing integrity and valve timing without risk of fire.  
 - **Static Fire Tests** \- Full propulsion system testing with ignition (valves, plumbing, combustion) while rocket remains stationary.  
 - **Launch Operations** \- Future capability for actual rocket launches
 
-# System Architecture
+## System Architecture
 
 The Cosmo-Wanda control system consists of two primary electronic subsystems connected via wireless communication:
 
