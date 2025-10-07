@@ -42,8 +42,8 @@ Provides remote visual monitoring of test stand operations. Required because ope
 - Accessible via IP addresses on local network
 
 ## Camera/Video Topology 
-<p>
-Cameras → PoE Switch → Proxmox Servers → Frigate VMs → Web Interface
+```
+Cameras → PoE Switch → Proxmox Servers → Frigate VMs → Web Interface  
 
                 ↓
 
@@ -52,7 +52,7 @@ Cameras → PoE Switch → Proxmox Servers → Frigate VMs → Web Interface
                 ↓
 
         Cosmo Ground Station
-</p>
+```
 
 ## Future Expandability
 
