@@ -1,10 +1,10 @@
 # About
 Wanda is the embedded electronics and software module located on the test stand. While the test stand provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
 
-Data Processing: Converts raw ADC values to engineering units 
-Data Transmission: Stores data in QuestDB and sends sensor data back to Cosmo 
-Command Reception: Listens for valve commands from Cosmo 
-Actuator Control: Activates GPIO pins to control relay board
+**Data Processing**: Converts raw ADC values to engineering units  
+**Data Transmission**: Stores data in QuestDB and sends sensor data back to Cosmo   
+**Command Reception**: Listens for valve commands from Cosmo  
+**Actuator Control**: Activates GPIO pins to control relay board  
 
 # Hardware Components 
 ### Raspberry Pi 5 Model B: 
@@ -22,6 +22,8 @@ High-precision analog-to-digital converter
 - Sensors are powered from regulated rails (e.g., 24 V for 4–20 mA loops; 5/12 V as required). 
 - The ADS1256 only measures inputs. Max safe input (after front-end) must remain within ADC common-mode and absolute maximum ratings. 
 - Stackable up to 2 hats per Pi
+- In differential mode, returns values from 0x000000 to 0x7fffff
+    - To get voltage multiply by 5.0/0x7fffff
 
 | Sensor Type         | Output                                | Measures      | Connection             |
 |---------------------|---------------------------------------|---------------|------------------------|
@@ -45,11 +47,10 @@ High-precision analog-to-digital converter
 - Support for multiple ADC configurations 
 
 ### ADC Manager ([adcmanager.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/adcmanager.py)) 
-- Manages multiple ADS1256 chips 
-- Converts raw ADC values to engineering units 
-- Formula: voltage = raw\_value \* 5.0 / 0x7fffff
-- Load cell tare calibration (averages 100 readings) and scaling 
+- Manages multiple KXR ADS1256 Pi Hats
 - Configuration-driven sensor mapping via config.yaml 
+- Converts raw ADC values to engineering units 
+- Load cell tare calibration (averages 100 readings) and scaling 
 
 ### Socket Server ([socket_server.py](https://github.com/KXR-UCF/LTI-25/blob/main/sockets/socket_server.py)) 
 - TCP server listens on the configured Wanda socket address — see Config Appendix 
@@ -57,9 +58,16 @@ High-precision analog-to-digital converter
 - Translates commands to GPIO relay actuation 
 - GPIO cleanup on shutdown (all relays set to OFF state) 
 
-### QuestDB Integration 
+### QuestDB
 - Time-series database for telemetry storage 
-- High-frequency data ingestion: Currently 60 samples per second (30,000+ SPS capable) 
+- High-frequency data ingestion: 30,000+ samples per second capable
 - Partitioned daily storage for efficient queries 
-- For current QuestDB ports and protocols, see Config Appendix → Network & Services. 
+- Ports:
+    - 9000: Rest API, Web Console
+    - 9009: InfluxDB Line Protocol (ILP)
+    - 8812: Postgres Wire Protocol (PGWire)
+    - 9003: Min health server
+
+#### Python Integration ([questdbTest.py](https://github.com/KXR-UCF/LTI-25/blob/main/QuestDB/questdbTest.py) (To be changed))
 - Continuously samples analog sensors via ADS1256 
+- Ingests data at 60 samples per second 
