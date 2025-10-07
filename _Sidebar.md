@@ -7,4 +7,4 @@
 
 [Camera Video System](/KXR-UCF/LTI-25/wiki/Camera-Video-System)
 
-[Power Systems](/KXR-UCF/LTI-25/wiki/Power-Systems)
+### [Power Systems](/KXR-UCF/LTI-25/wiki/Power-Systems)
