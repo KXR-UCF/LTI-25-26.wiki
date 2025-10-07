@@ -1,5 +1,3 @@
-## About
-
 Provides remote visual monitoring of test stand operations. Required because operators cannot be physically present during testing due to safety requirements at 4,400+ foot distance.
 
 ## Hardware Components

@@ -1,4 +1,3 @@
-## About
  ![][image13]
 
 Cosmo is the operator control station housing the interface for the entire system.
