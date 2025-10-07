@@ -1,10 +1,20 @@
 
- [Test Stand & Mechanical Components](/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components)
+### [Home](/KXR-UCF/LTI-25/wiki)
 
-[Cosmo Subsystem](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)
+### [Test Stand & Mechanical Components](/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components)
 
-[Wanda Subsystem](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem)
+### [Cosmo Subsystem](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)
 
-[Camera Video System](/KXR-UCF/LTI-25/wiki/Camera-Video-System)
+### [Wanda Subsystem](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem)
+
+### [Camera Video System](/KXR-UCF/LTI-25/wiki/Camera-Video-System)
 
 ### [Power Systems](/KXR-UCF/LTI-25/wiki/Power-Systems)
+
+### [Inter-System Communication](/KXR-UCF/LTI-25/wiki/Inter‐System-Communication)
+
+### [Launch Operations](/KXR-UCF/LTI-25/wiki/Launch-Operations)
+
+### [Test Locations](/KXR-UCF/LTI-25/wiki/Test-Locations)
+
+### [System Startup & Shutdown Proceduers]()
