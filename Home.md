@@ -1,6 +1,3 @@
-> [!NOTE]
-> This wiki may be missing information while we transfer our documentation here.
-
 <p align="center">
     <img width="320" height="320" alt="LTI_logo" src="https://github.com/user-attachments/assets/b84b0681-fbff-4b82-a91c-25062f114b9c" />  
 </p>
