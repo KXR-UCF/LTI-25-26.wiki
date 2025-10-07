@@ -4,7 +4,7 @@
 Launch Test & Infrastructure, as a collective whole, supports the development of liquid, solid, and hybrid propulsion projects.  
 Remote operation is essential due to the explosive nature of rocket testing and regulatory requirements at airport testing locations.
 
-**Test Types Supported {#test-types-supported}**
+# Supported Operations
 
 - **Cold Flow Tests** \- Pressurized inert fluid (usually nitrogen or water) flowed through the system without ignition to validate plumbing integrity and valve timing without risk of fire.  
 - **Static Fire Tests** \- Full propulsion system testing with ignition (valves, plumbing, combustion) while rocket remains stationary.  
