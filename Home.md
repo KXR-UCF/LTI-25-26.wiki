@@ -14,15 +14,15 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 
 The Cosmo-Wanda control system consists of two primary electronic subsystems connected via wireless communication:
 
-[COSMO](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) (Ground Station) \<---\> WANDA (Downrange Electronics)
+[COSMO](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) (Ground Station) \<---\> [WANDA](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) (Downrange Electronics)
 
 - 4,400+ feet apart via Ubiquiti point-to-point wireless
 
-**Cosmo** is located at the ground station with the operators, providing the user interface and command transmission.
+**[Cosmo](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)** is located at the ground station with the operators, providing the user interface and command transmission.
 
-**Wanda** is located downrange at the test stand, providing electronic control of the test stand's mechanical systems (valves, igniters) and data acquisition from the test stand's sensors.
+**[Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem)** is located downrange at the test stand, providing electronic control of the test stand's mechanical systems (valves, igniters) and data acquisition from the test stand's sensors.
 
-The **Test Stand** itself is the physical mechanical infrastructure (detailed in its own section) that Wanda controls and monitors.
+The **Test Stand** itself is the physical mechanical infrastructure (detailed in its own section) that [Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) controls and monitors.
 
 # Glossary
 
@@ -52,7 +52,7 @@ The **Test Stand** itself is the physical mechanical infrastructure (detailed in
 
 **WebSocket**: Protocol for real-time bidirectional communication between client and server
 
-**ADS1256**: Texas Instruments 24-bit analog-to-digital converter with programmable gain amplifier and 8-channel input multiplexer. Provides high-resolution sensor data acquisition for Wanda subsystem.
+**ADS1256**: Texas Instruments 24-bit analog-to-digital converter with programmable gain amplifier and 8-channel input multiplexer. Provides high-resolution sensor data acquisition for [Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) subsystem.
 
 **PGA (Programmable Gain Amplifier)**: Adjustable amplifier that increases small sensor signals (millivolts) to better utilize the full range of the ADC, improving measurement resolution.
 
