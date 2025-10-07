@@ -1,1 +1,1 @@
-# Launch Test & Infrastructure Cosmo‐Wanda Documentation
+# Launch & Test Infrastructure Cosmo‐Wanda Documentation
