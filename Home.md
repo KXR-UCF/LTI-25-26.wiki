@@ -14,7 +14,7 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 
 The Cosmo-Wanda control system consists of two primary electronic subsystems connected via wireless communication:
 
-[COSMO](/Cosmo-Subsystem.md) (Ground Station) \<---\> WANDA (Downrange Electronics)
+[COSMO](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) (Ground Station) \<---\> WANDA (Downrange Electronics)
 
 - 4,400+ feet apart via Ubiquiti point-to-point wireless
 
