@@ -20,13 +20,14 @@ Design Documentation available [here](https://github.com/KXR-UCF/LTI-25/tree/mai
 - Up to 2 hats can be stacked per raspberry pi
 
 #### ADS1256 24-bit ADC: 
-High-precision analog-to-digital converter 
+Datasheet and chip information available [here](https://www.ti.com/product/ADS1256)  
+- High-precision analog-to-digital converter  
 - 8-single channel inputs (configured for 4 differential channels)
 - SPI communication interface 
 - Configurable gain (1x to 64x) 
 - Configurable sampling rates (5 to 30,000 SPS) 
 - In differential mode, returns values from 0x000000 to 0x7fffff
-    - To get voltage multiply by 5.0/0x7fffff
+    - To get voltage multiply by 5.0/0x7fffff  
 
 | Sensor Type         | Output                                | Measures      | Connection             |
 |---------------------|---------------------------------------|---------------|------------------------|
@@ -35,6 +36,7 @@ High-precision analog-to-digital converter
 | Thermocouple        | Analog (amplified)                    | Temperature   | ADS1256 or MCU Custom  |
 
 ### BEVRLink 8 Channel Relay HAT
+Datasheet available [here](https://m.media-amazon.com/images/I/91LyoshYOlL.pdf?ref=dp_product_quick_view)
 - 8 GPIO-controlled relay outputs: 
     - NOx Fill/Vent/Relief Nitrogen 
     - Fill/Vent Continuity/Fire 
