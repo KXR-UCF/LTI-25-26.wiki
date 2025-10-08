@@ -1,4 +1,4 @@
-# FAR (Friends of Amateur Rocketry) - California
+## FAR (Friends of Amateur Rocketry) - California
 
 **Used For**: Liquid motor testing and launches
 
@@ -17,7 +17,7 @@
 - Liquid motor launches  
 - Complex propulsion system validation
 
-# Palm Bay, Florida
+## Palm Bay, Florida
 
 **Used For**: Solid motor launches under 10,000 feet altitude
 
@@ -37,7 +37,7 @@
 - Basic avionics testing
 
 
-# IREC Launch Sites (Texas/Mexico)
+## IREC Launch Sites (Texas/Mexico)
 
 **Used For**: IREC competition solid motor launches
 
@@ -56,7 +56,7 @@
 - Solid motor only (per competition rules)  
 - 10,000+ feet target altitudes
 
-# Regulatory Context
+## Regulatory Context
 
 **Why Location Matters:**
 
