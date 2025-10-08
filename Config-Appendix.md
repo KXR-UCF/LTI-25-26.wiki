@@ -1,7 +1,7 @@
 This section serves as the **single source of truth** for all network, GPIO, and polling configurations.  
 Any changes to IPs, ports, or pin assignments must be reflected here.
 
-## Network & Services {#network-&-services}
+## Network & Services
 
 | Service | Host | Port | Protocol | Purpose |
 | :---- | :---- | ----: | :---- | :---- |
@@ -17,7 +17,7 @@ All services are on the same subnet using DHCP or static reservations.
 
 ---
 
-## GPIO → Relay Table (BCM Numbering) {#gpio-→-relay-table-(bcm-numbering)}
+## GPIO → Relay Table (BCM Numbering)
 
 | Relay | BCM Pin | Function | Fail-safe |
 | ----: | ----: | :---- | :---- |
@@ -35,7 +35,7 @@ All outputs are **fail-OFF**: on process exit or E-stop, GPIOs de-energize and v
 
 ---
 
-## Polling Rates {#polling-rates}
+## Polling Rates
 
 | Subsystem | Rate / Interval | Notes |
 | :---- | :---- | :---- |
