@@ -14,7 +14,7 @@ The test stand is instrumented with multiple sensor types for real-time monitori
 
 ## Pressure Transducers
 
-![][image4]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/PT-Diagram.png)
 
 - **Type**: Piezoresistive or strain gauge pressure sensors  
     
@@ -81,8 +81,7 @@ The test stand is instrumented with multiple sensor types for real-time monitori
 
 ## Thermocouples
 
-\`  
-![][image5]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/ThermocoupleDiagram.png)
 
 **How Thermocouples Work:** Thermocouples consist of two dissimilar metal wires joined at one end (hot junction/measurement point). When the hot junction is heated, it generates a small voltage due to the Seebeck effect. A reference temperature (cold junction) is measured separately, and the temperature difference creates a measurable voltage signal. The voltage-to-temperature relationship is unique for each thermocouple type.
 
