@@ -1,4 +1,4 @@
- ![][image13]
+ ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Cosmo_FRONT.png)
 
 Cosmo is the operator control station housing the interface for the entire system.
 
@@ -26,12 +26,12 @@ Cosmo is the operator control station housing the interface for the entire syste
 
 **Physical Control Board**: Hardware switches and indicators
 
-![][image14]  
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoSwitches_TOP.png)  
 ESP32-based control panel with 10 covered toggle switches, status displays, momentary buttons, and emergency stop
 
-![][image15]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoSwitches_BOTTOM.png)
 
-![][image16]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoSwitchesPCB.png)
 
 - ESP32-based microcontroller  
 - 10 covered toggle switches for valve control  
@@ -44,6 +44,8 @@ ESP32-based control panel with 10 covered toggle switches, status displays, mome
 **Wireless Point-to-Point Radio**: Ubiquiti equipment for long-range communication
 
 **Router**: Local network infrastructure
+
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoRouter.png)
 
 **Power System (Uprange at Cecil MCC)**
 
@@ -107,7 +109,7 @@ Unified React application with two UI modes accessible via toggle switch
 - Historical data analysis  
 - Custom dashboard creation
 
-## How Cosmo Works {#how-cosmo-works}
+## How Cosmo Works
 
 1. **Command Input**: Operators interact via web UI or physical control board switches  
 2. **Command Processing**: Socket client reads serial data from ESP32 control board  
