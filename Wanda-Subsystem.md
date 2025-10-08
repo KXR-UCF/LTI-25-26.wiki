@@ -1,15 +1,15 @@
-Wanda is the embedded electronics and software system located on the test stand. While the test stand provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
+Wanda is the embedded electronics and software system located on the test stand. While the [test stand](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components) provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
 
 **Data Processing**: Converts raw ADC values to engineering units  
-**Data Transmission**: Stores data in QuestDB and sends sensor data back to Cosmo   
-**Command Reception**: Listens for valve commands from Cosmo  
-**Actuator Control**: Activates GPIO pins to control relay board  
+**Data Transmission**: Stores data in [QuestDB](https://questdb.com/) and sends sensor data back to [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)   
+**Command Reception**: Listens for valve commands from [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)  
+**Actuator Control**: Activates GPIO pins to control [relay board](#BEVRLink-8-Channel-Relay-HAT)  
 
 ## Hardware Components 
 ### Raspberry Pi 5:
 Main computer running Linux
 - Connected to [KXR AD1256 Pi Hat](#KXR-ADS1256-Pi-Hat) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
-- Hosts QuestDB database for data acquisition using docker
+- Hosts [QuestDB](https://questdb.com/) database for data acquisition using [docker](https://en.wikipedia.org/wiki/Docker_(software))
 
 Image:  
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Pi4_TOP.png)
@@ -40,9 +40,9 @@ Datasheet and chip information available [here](https://www.ti.com/product/ADS12
 
 | Sensor Type         | Output                                | Measures      | Connection             |
 |---------------------|---------------------------------------|---------------|------------------------|
-| Load Cell           | Analog (differential)                 | Thrust/Force  | ADS1256 via Custom PCB | 
-| Pressure Transducer | Analog (differential or current loop) | Line Pressure | ADS1256 via Custom PCB |
-| Thermocouple        | Analog (amplified)                    | Temperature   | ADS1256 or MCU Custom  |
+| [Load Cell](github.com/KXR-UCF/LTI-25/wiki/Instrumentation-&-Sensors#load-cells)           | Analog (differential)                 | Thrust/Force  | ADS1256 via Custom PCB | 
+| [Pressure Transducer](https://github.com/KXR-UCF/LTI-25/wiki/Instrumentation-&-Sensors#pressure-transducers) | Analog (differential or current loop) | Line Pressure | ADS1256 via Custom PCB |
+| [Thermocouple](https://github.com/KXR-UCF/LTI-25/wiki/Instrumentation-&-Sensors#thermocouples)        | Analog (amplified)                    | Temperature   | ADS1256 or MCU Custom  |
 
 ### BEVRLink 8 Channel Relay HAT
 Datasheet available [here](https://m.media-amazon.com/images/I/91LyoshYOlL.pdf?ref=dp_product_quick_view)
@@ -58,20 +58,22 @@ Image:
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/BevrLinkRelayHat_TOP.png)
 
 ## Software Components
-### ADS1256 Module ([ADS1256.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/ADS1256.py)) 
+### ADS1256 Module 
+File: [ADS1256.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/ADS1256.py) 
 - Low-level SPI communication with ADC chips Channel reading and configuration management 
-- Hardware initialization and calibration 
 - Support for multiple ADC configurations 
 
-### ADC Manager ([adcmanager.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/adcmanager.py)) 
+### ADC Manager 
+File: [adcmanager.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/adcmanager.py) 
 - Manages multiple KXR ADS1256 Pi Hats
 - Configuration-driven sensor mapping via config.yaml 
 - Converts raw ADC values to engineering units 
-- Load cell tare calibration (averages multiple readings) 
+- [Load cell](github.com/KXR-UCF/LTI-25/wiki/Instrumentation-&-Sensors#load-cells) tare calibration (averages multiple readings) 
 
-### Socket Server ([socket_server.py](https://github.com/KXR-UCF/LTI-25/blob/main/sockets/socket_server.py)) 
+### Socket Server 
+File: [socket_server.py](https://github.com/KXR-UCF/LTI-25/blob/main/sockets/socket_server.py)
 - TCP server listens on port 9600
-- Receives control commands from Cosmo 
+- Receives control commands from [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) 
 - Translates commands to GPIO relay actuation 
 - GPIO cleanup on shutdown (all relays set to OFF state) 
 
@@ -85,6 +87,7 @@ Image:
     - 8812: Postgres Wire Protocol (PGWire)
     - 9003: Min health server
 
-#### Python Integration ([questdbTest.py](https://github.com/KXR-UCF/LTI-25/blob/main/QuestDB/questdbTest.py) (To be changed))
+#### Python Integration 
+File: [questdbTest.py](https://github.com/KXR-UCF/LTI-25/blob/main/QuestDB/questdbTest.py) (To be changed)
 - Continuously samples analog sensors via ADS1256 
 - Ingests data at 60 samples per second 
