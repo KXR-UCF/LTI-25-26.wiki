@@ -1,4 +1,4 @@
-Uprange Power (Cosmo at Cecil MCC)
+## Uprange Power (Cosmo at Cecil MCC)
 
 **Wall Power at Cecil MCC**
 
@@ -17,7 +17,7 @@ Uprange Power (Cosmo at Cecil MCC)
 - Separate power cable  
 - Standard AC adapter
 
-### Downrange Power (Wanda at Test Stand)
+## Downrange Power (Wanda at Test Stand)
 
 **Primary Power Source**
 
