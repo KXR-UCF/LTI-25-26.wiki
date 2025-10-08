@@ -1,6 +1,6 @@
 The test stand is instrumented with multiple sensor types for real-time monitoring:
 
-### Load Cells
+## Load Cells
 
 - **Type**: Strain gauge-based load cells  
 - **Output**: Differential analog voltage (typically 0-20mV at full scale)  
@@ -12,7 +12,7 @@ The test stand is instrumented with multiple sensor types for real-time monitori
   - Typically 3 load cells to measure the thrust  
 - **Connection**: ADS1256 ADC via custom PCB signal conditioning
 
-### Pressure Transducers
+## Pressure Transducers
 
 ![][image4]
 
@@ -79,7 +79,7 @@ The test stand is instrumented with multiple sensor types for real-time monitori
 - **Purpose**: Monitor system pressures throughout test sequence  
 - **Connection**: ADS1256 ADC via custom PCB signal conditioning
 
-### Thermocouples
+## Thermocouples
 
 \`  
 ![][image5]
