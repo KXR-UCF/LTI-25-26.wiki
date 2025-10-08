@@ -22,3 +22,5 @@
 ### [Test Locations](/KXR-UCF/LTI-25/wiki/Test-Locations)
 
 ### [System Startup & Shutdown Proceduers](/KXR-UCF/LTI-25/wiki/System-Startup-&-Shutdown-Procedures)
+
+### [Config Appendix](/KXR-UCF/LTI-25/wiki/Config-Appendix)
