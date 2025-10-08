@@ -1,7 +1,7 @@
 Wanda is the embedded electronics and software system located on the test stand. While the [test stand](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components) provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
 
 **Data Processing**: Converts raw ADC values to engineering units  
-**Data Transmission**: Stores data in [QuestDB](https://questdb.com/) and sends sensor data back to [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)   
+**Data Transmission**: Stores data in [QuestDB](#questdb) and sends sensor data back to [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)   
 **Command Reception**: Listens for valve commands from [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)  
 **Actuator Control**: Activates GPIO pins to control [relay board](#BEVRLink-8-Channel-Relay-HAT)  
 
@@ -9,7 +9,7 @@ Wanda is the embedded electronics and software system located on the test stand.
 ### Raspberry Pi 5:
 Main computer running Linux
 - Connected to [KXR AD1256 Pi Hat](#KXR-ADS1256-Pi-Hat) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
-- Hosts [QuestDB](https://questdb.com/) database for data acquisition using [docker](https://en.wikipedia.org/wiki/Docker_(software))
+- Hosts [QuestDB](#questdb) database for data acquisition using [docker](https://en.wikipedia.org/wiki/Docker_(software))
 
 Image:  
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Pi4_TOP.png)
