@@ -1,5 +1,5 @@
 <p align="center">
-    <img width="320" height="320" alt="LTI_logo" src="https://github.com/user-attachments/assets/b84b0681-fbff-4b82-a91c-25062f114b9c" />  
+    <img width="320" height="320" alt="LTI_logo" src="https://github.com/KXR-UCF/LTI-25/wiki/Images/LTI_Logo.png" />  
 </p>
 <h1 align="center"> Launch & Test Infrastructure (LTI) </h1>
 
