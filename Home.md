@@ -12,7 +12,7 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 
 - **Cold Flow Tests** \- Pressurized inert fluid (usually nitrogen or water) flowed through the system without ignition to validate plumbing integrity and valve timing without risk of fire.  
 - **Static Fire Tests** \- Full propulsion system testing with ignition (valves, plumbing, combustion) while rocket remains stationary.  
-- **Launch Operations** \- Future capability for actual rocket launches
+- **[Launch Operations](https://github.com/KXR-UCF/LTI-25/wiki/Launch-Operations)** \- Future capability for actual rocket launches
 
 ## System Architecture
 
@@ -24,9 +24,9 @@ The Cosmo-Wanda control system consists of two primary electronic subsystems con
 
 **[Cosmo](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)** is located at the ground station with the operators, providing the user interface and command transmission.
 
-**[Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem)** is located downrange at the test stand, providing electronic control of the test stand's mechanical systems (valves, igniters) and data acquisition from the test stand's sensors.
+**[Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem)** is located downrange at the [test stand](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components), providing electronic control of the [test stand's](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components) mechanical systems (valves, igniters) and data acquisition from the [test stand's](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components) sensors.
 
-The **Test Stand** itself is the physical mechanical infrastructure (detailed in its own section) that [Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) controls and monitors.
+The **[Test Stand](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components)** itself is the physical mechanical infrastructure (detailed in its own section) that [Wanda](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) controls and monitors.
 
 # Glossary
 
