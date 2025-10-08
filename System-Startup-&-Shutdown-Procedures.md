@@ -1,4 +1,4 @@
-## Startup Sequence {#startup-sequence}
+## Startup Sequence
 
 **Cosmo (Ground Station)**
 
@@ -29,7 +29,7 @@
 5. Confirm camera coverage of test stand  
 6. Verify abort command functionality
 
-## Shutdown Sequence {#shutdown-sequence}
+## Shutdown Sequence
 
 **Post-Test Shutdown**
 
