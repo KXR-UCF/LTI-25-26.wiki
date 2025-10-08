@@ -30,7 +30,7 @@
 
 ## Data Flow Architecture
 
-![][image17]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/DataFlowDiagram.png)
 
 ### Valve Control Flow
 
