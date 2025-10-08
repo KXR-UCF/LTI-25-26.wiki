@@ -11,12 +11,22 @@ Main computer running Linux
 - Connected to [KXR AD1256 Pi Hat](#KXR-ADS1256-Pi-Hat) and [BEVRLink 8 Channel Relay HAT](#BEVRLink-8-Channel-Relay-HAT)
 - Hosts QuestDB database for data acquisition using docker
 
+Image:  
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Pi4_TOP.png)
+
 ### KXR ADS1256 Pi Hat
 Design Documentation available [here](https://github.com/KXR-UCF/LTI-25/tree/main/ADS1256/Pi%20Hat)
 - Interfaces up to four sensors with the Raspberry Pi
 - Uses a HiLetgo [ADS1256](#ads1256-24-bit-adc) breakout board
     - The [ADS1256](#ads1256-24-bit-adc) is used to convert the analog inputs from the sensors into digital inputs the Pi can read
 - Up to 2 hats can be stacked per raspberry pi
+
+Images:  
+- Front:  
+<img width="640px" src="https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/Pi%20Hat/images/PCB_front.jpg"></img>
+
+- Back:  
+<img width="640px" src="https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/Pi%20Hat/images/PCB_back.jpg"></img>
 
 #### ADS1256 24-bit ADC: 
 Datasheet and chip information available [here](https://www.ti.com/product/ADS1256)  
@@ -42,7 +52,10 @@ Datasheet available [here](https://m.media-amazon.com/images/I/91LyoshYOlL.pdf?r
     - Enable/Fire 
 - Controls high-power solenoid valves 
 - Relays are remotely controlled switches 
-    - This allows for the pi to switch on and off higher voltage lines
+    - This allows for the pi to switch on and off higher voltage lines  
+
+Image:  
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/BevrLinkRelayHat_TOP.png)
 
 ## Software Components
 ### ADS1256 Module ([ADS1256.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/ADS1256.py)) 
