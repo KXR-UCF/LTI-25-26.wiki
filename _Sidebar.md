@@ -15,6 +15,8 @@
 
 ### [Inter-System Communication](/KXR-UCF/LTI-25/wiki/Inter‐System-Communication)
 
+### [Instrumentation & Sensors](/KXR-UCF/LTI-25/wiki/Instrumentation-&-Sensors)
+
 ### [Launch Operations](/KXR-UCF/LTI-25/wiki/Launch-Operations)
 
 ### [Test Locations](/KXR-UCF/LTI-25/wiki/Test-Locations)
