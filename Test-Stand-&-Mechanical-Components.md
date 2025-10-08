@@ -1,7 +1,7 @@
-![][image2]  
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/WandaStandPlumbing.png)  
 Mechanical/Plumbing side of Test Stand (Wanda).   
-![][image3]
 
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/WandaStandElectrical.png)  
 Electrical/Software side of Test Stand (Wanda).
 
 **What the Test Stand Is:** The test stand is the physical/mechanical infrastructure located downrange at the test site. It consists of the structural frame, propellant plumbing, solenoid valves, and sensors \- essentially all the "hardware you can touch" that makes up the rocket testing apparatus.
@@ -74,7 +74,7 @@ The test stand has two primary fluid systems:
 
 ### Example
 
-![][image6]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/P&ID-Example.png)
 
 P\&ID (Piping & Instrumentation Diagram) Example: This diagram shows a typical liquid rocket propulsion system layout. P\&IDs use standard symbols to represent:
 
@@ -102,7 +102,7 @@ The test stand uses similar P\&ID documentation to map out propellant flow paths
 
 **Valves**
 
-![][image7]
+![](https://github.com/KXR-UCF/LTI-25/wiki/Images/ValvesImage.png)
 
 - Solenoid valves: Electrically actuated, controlled by relay board  
 - 12V pneumatic-powered solenoids for high flow rates  
