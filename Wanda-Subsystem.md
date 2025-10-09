@@ -1,5 +1,7 @@
 Wanda is the embedded electronics and software system located on the [test stand](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components). While the [test stand](https://github.com/KXR-UCF/LTI-25/wiki/Test-Stand-&-Mechanical-Components) provides the mechanical hardware (valves, plumbing, sensors), Wanda provides the electronic control and data acquisition systems that make remote operation possible.
 
+<img width="489" height="363" alt="image" src="https://github.com/user-attachments/assets/f9486ad7-6e5c-4312-b494-43e8e605d661" />
+
 **Data Processing**: Converts raw ADC values to engineering units  
 **Data Transmission**: Stores data in [QuestDB](#questdb) and sends sensor data back to [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)   
 **Command Reception**: Listens for valve commands from [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem)  
