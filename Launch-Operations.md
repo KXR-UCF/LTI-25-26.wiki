@@ -34,7 +34,7 @@
 - Wireless equipment mounted on launch rail (built from truss)  
 - Same power and network setup
 
-#### What Changes {#what-changes}
+### What Changes 
 
 **Removed Components:**
 
