@@ -1,6 +1,6 @@
- ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Cosmo_FRONT.png)
-
 Cosmo is the operator control station housing the interface for the entire system.
+
+ ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Cosmo_FRONT.png)
 
 ### Role
 
