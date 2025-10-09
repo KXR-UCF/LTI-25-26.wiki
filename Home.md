@@ -18,7 +18,7 @@ Cosmo-Wanda is an embedded software system that enables engineers to safely test
 
 It consists of two primary electronic subsystems connected via wireless communication:
 
-<img width="614" height="243" alt="image" src="https://github.com/KXR-UCF/LTI-25/wiki/Images/SystemArchitecture.png" />
+<img width="614" height="243" alt="image" src="https://github.com/user-attachments/assets/f95418cc-8995-4fb6-8365-937dfa024026" />
 
 [COSMO](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) (Ground Station) \<---\> [WANDA](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) (Downrange Electronics)
 
