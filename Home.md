@@ -14,7 +14,7 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 
 ## System Architecture
 
-The Cosmo-Wanda is an embedded software system that enables engineers to safely test rocket engines by remotely controlling valves and monitoring live sensor data.
+Cosmo-Wanda is an embedded software system that enables engineers to safely test rocket engines by remotely controlling valves and monitoring live sensor data.
 
 It consists of two primary electronic subsystems connected via wireless communication:
 
