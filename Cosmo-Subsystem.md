@@ -67,8 +67,6 @@ ESP32-based control panel with 10 covered toggle switches, status displays, mome
 * Power supply input: 120V AC from Pelican case
 * Power supply outputs: 5V DC and 12V DC for electronics
 
-**Wireless Point-to-Point Radio**: Ubiquiti equipment for long-range communication
-
 **Router**: Local network infrastructure, underneath laptop 
 
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoRouter.png)
