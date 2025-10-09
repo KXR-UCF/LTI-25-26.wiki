@@ -29,32 +29,49 @@ Cosmo is the operator control station housing the interface for the entire syste
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoSwitches_TOP.png)  
 ESP32-based control panel with 10 covered toggle switches, status displays, momentary buttons, and emergency stop
 
+* 10 toggle switches with red hinged safety covers
+* Top row (5 switches): NOx Fill, NOx Vent, NOx Relief, Nitrogen Fill, Nitrogen Vent
+* Bottom row (5 switches): Continuity Check, Fire Enable Key, Fire Trigger, Reserved/Abort, Reserved
+* 5 blue backlit LCD status displays positioned in center between switch rows
+* Each display shows real-time valve status (OPEN/CLOSED/ERROR/ARMED)
+* 5 blue illuminated momentary push buttons (top row)
+* Large red mushroom emergency stop button (right side, twist-to-release)
+* Rotary control or key switch (left side)
+* Two circular indicators/meters (right side)
+* Wooden panel with cutouts for all controls and displays
+* Labels identifying each switch function
+* Safety covers require deliberate two-hand operation
+
+
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoSwitches_BOTTOM.png)
 
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoSwitchesPCB.png)
 
-- ESP32-based microcontroller  
-- 10 covered toggle switches for valve control  
-- 5 covered buttons  
-- Dedicated Arm/Fire Key  
-- Status indicators  
-- Serial-over-USB communication (9600 baud to /dev/ttyACM0)  
-- Hardware backup control path independent of web UI
+* Custom PCB breakout board labeled "THE CRIMSON"
+* 15 connection ports labeled PORT1-PORT15 and C1-C15
+* Ports connect to front panel switches, buttons, and displays
+* ESP32 microcontroller mounted on top of Crimson board
+* ESP32 communicates via USB serial (9600 baud, /dev/ttyACM0) to laptop
+* 5 custom green PCBs with integrated display modules
+* Each display board serves two front-panel switches
+* Display boards connect via multi-pin headers and ribbon cables
+* Separate black controller board manages all display modules (left side)
+* Display controller communicates with displays via I2C protocol
+* All 5 display boards share same I2C bus (SDA/SCL pins)
+* All displays show identical information due to shared I2C connection
+* Display controller operates independently from ESP32
+* White ribbon cables with colored conductors distribute I2C signals
+* Twisted pair wiring connects switches and buttons to Crimson ports
+* Spiral cable wrap for wire organization and strain relief
+* Switching power supply with perforated metal housing (center-right)
+* Power supply input: 120V AC from Pelican case
+* Power supply outputs: 5V DC and 12V DC for electronics
 
 **Wireless Point-to-Point Radio**: Ubiquiti equipment for long-range communication
 
-**Router**: Local network infrastructure
+**Router**: Local network infrastructure, underneath laptop 
 
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/CosmoRouter.png)
-
-**Power System (Uprange at Cecil MCC)**
-
-- Wall power at Cecil MCC  
-- Cosmo takes 120V AC, has internal 5/12/24V DC supply:  
-  - **5V**: USB Powered Monitor, Fans  
-  - **12V**: Router, Large Monitor  
-  - **24V**: PoE port for Ubiquiti  
-- Cosmo laptop power cable
 
 ## Software Components
 
@@ -95,7 +112,6 @@ Unified React application with two UI modes accessible via toggle switch
    - Used for solid motor testing
 
    
-
 2. **Liquid-UI Mode**  
      
    - React \+ Recharts visualization  
@@ -103,18 +119,3 @@ Unified React application with two UI modes accessible via toggle switch
    - Controls: 8 switches (NOX fill/vent/relief, Nitrogen fill/vent, continuity, launch key, abort)  
    - Used for liquid motor testing
 
-**Grafana Dashboard**
-
-- Alternative visualization interface  
-- Historical data analysis  
-- Custom dashboard creation
-
-## How Cosmo Works
-
-1. **Command Input**: Operators interact via web UI or physical control board switches  
-2. **Command Processing**: Socket client reads serial data from ESP32 control board  
-3. **Command Transmission**: TCP client sends commands to Wanda's socket server  
-4. **Data Reception**: Backend server polls QuestDB on Wanda   
-5. **Data Broadcasting**: WebSocket server pushes updates to all connected frontends  
-6. **Visualization**: React frontends render live charts and display current readings  
-7. **Monitoring**: Operators view camera feeds and system status remotely
