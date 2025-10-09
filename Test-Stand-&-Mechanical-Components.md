@@ -112,7 +112,12 @@ The test stand uses similar P\&ID documentation to map out propellant flow paths
 
 - Burst discs: Mechanical overpressure protection  
 - Check valves: Prevent reverse flow  
-- Pressure relief valves: Hardware backup to software control  
+- Pressure relief valves: Hardware backup to software control 
+   - RV1 Series: Low pressure (10-250 psig)
+   - RV2 Series: High pressure (225-6000 psig)
+   - Spring-loaded mechanical operation
+   - Automatically vents at setpoint 
+   - [Technical Datasheet: Hy-Lok RV Series (PDF)](https://dpk3n3gg92jwt.cloudfront.net/domains/hylok/pdf/RV-Series.pdf)
 - Physical barriers: Blast shields and containment
 
 ## Power Distribution
