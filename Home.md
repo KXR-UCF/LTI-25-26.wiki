@@ -16,10 +16,9 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 
 The Cosmo-Wanda is an embedded software system that enables engineers to safely test rocket engines by remotely controlling valves and monitoring live sensor data.
 
-
-
-
 It consists of two primary electronic subsystems connected via wireless communication:
+
+<img width="614" height="243" alt="image" src="https://github.com/user-attachments/assets/f95418cc-8995-4fb6-8365-937dfa024026" />
 
 [COSMO](/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) (Ground Station) \<---\> [WANDA](/KXR-UCF/LTI-25/wiki/Wanda-Subsystem) (Downrange Electronics)
 
