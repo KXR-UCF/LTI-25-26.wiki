@@ -3,8 +3,6 @@
 </p>
 <h1 align="center"> Launch & Test Infrastructure (LTI) </h1>
 
-
-
 Launch & Test Infrastructure, as a collective whole, supports the development of liquid, solid, and hybrid propulsion projects.  
 Remote operation is essential due to the explosive nature of rocket testing and regulatory requirements at airport testing locations.
 
@@ -17,6 +15,9 @@ Remote operation is essential due to the explosive nature of rocket testing and 
 ## System Architecture
 
 The Cosmo-Wanda is an embedded software system that enables engineers to safely test rocket engines by remotely controlling valves and monitoring live sensor data.
+
+
+
 
 It consists of two primary electronic subsystems connected via wireless communication:
 
