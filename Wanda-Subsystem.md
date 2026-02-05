@@ -17,7 +17,7 @@ Image:
 ![](https://github.com/KXR-UCF/LTI-25/wiki/Images/Pi4_TOP.png)
 
 ### KXR ADS1256 Pi Hat
-Design Documentation available [here](https://github.com/KXR-UCF/LTI-25/tree/main/ADS1256/Pi%20Hat)
+Design Documentation available [here](https://github.com/KXR-UCF/LTI-25/tree/main/Wanda/ADC/Pi%20Hat)
 - Interfaces up to four sensors with the Raspberry Pi
 - Uses a HiLetgo [ADS1256](#ads1256-24-bit-adc) breakout board
     - The [ADS1256](#ads1256-24-bit-adc) is used to convert the analog inputs from the sensors into digital inputs the Pi can read
@@ -25,10 +25,10 @@ Design Documentation available [here](https://github.com/KXR-UCF/LTI-25/tree/mai
 
 Images:  
 - Front:  
-<img width="640px" src="https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/Pi%20Hat/images/PCB_front.jpg"></img>
+<img width="640px" src="https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/ADC/Pi%20Hat/images/PCB_front.jpg"></img>
 
 - Back:  
-<img width="640px" src="https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/Pi%20Hat/images/PCB_back.jpg"></img>
+<img width="640px" src="https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/ADC/Pi%20Hat/images/PCB_back.jpg"></img>
 
 #### ADS1256 24-bit ADC: 
 Datasheet and chip information available [here](https://www.ti.com/product/ADS1256)  
@@ -61,23 +61,31 @@ Image:
 
 ## Software Components
 ### ADS1256 Module 
-File: [ADS1256.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/ADS1256.py) 
+File: [ADS1256.py](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/ADC/ADS1256.py) 
 - Low-level SPI communication with ADC chips Channel reading and configuration management 
 - Support for multiple ADC configurations 
 
 ### ADC Manager 
-File: [adcmanager.py](https://github.com/KXR-UCF/LTI-25/blob/main/ADS1256/adcmanager.py) 
+File: [adcmanager.py](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/ADC/adcmanager.py) 
 - Manages multiple KXR ADS1256 Pi Hats
 - Configuration-driven sensor mapping via config.yaml 
 - Converts raw ADC values to engineering units 
 - [Load cell](github.com/KXR-UCF/LTI-25/wiki/Instrumentation-&-Sensors#load-cells) tare calibration (averages multiple readings) 
 
-### Socket Server 
-File: [socket_server.py](https://github.com/KXR-UCF/LTI-25/blob/main/sockets/socket_server.py)
+### Controller Socket Server 
+File: [controllerSocketServer.py](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/Controls/controllerSocketServer.py)
 - TCP server listens on port 9600
 - Receives control commands from [Cosmo](https://github.com/KXR-UCF/LTI-25/wiki/Cosmo-Subsystem) 
 - Translates commands to GPIO relay actuation 
 - GPIO cleanup on shutdown (all relays set to OFF state) 
+- Relays command to worker pis
+- Relays are mapped to switches in [config.yaml](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/Controls/config.yaml)
+- The config file can be overwritten in [overrideCMD.py](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/Controls/overrideCMD.py) to support one switch firing multiple relays at different times.
+
+### Worker Socket Server
+File: [workerSocketClient.py](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/Controls/workerSocketClient.py)
+- Receives commands from controller Pi
+- Controls relays
 
 ### QuestDB
 - Time-series database for telemetry storage 
@@ -90,6 +98,6 @@ File: [socket_server.py](https://github.com/KXR-UCF/LTI-25/blob/main/sockets/soc
     - 9003: Min health server
 
 #### Python Integration 
-File: [questdbTest.py](https://github.com/KXR-UCF/LTI-25/blob/main/QuestDB/questdbTest.py) (To be changed)
+File: [dataingestion.py](https://github.com/KXR-UCF/LTI-25/blob/main/Wanda/dataingestion.py)
 - Continuously samples analog sensors via ADS1256 
-- Ingests data at 60 samples per second 
+- Ingests data at 120 rows of data per second 
